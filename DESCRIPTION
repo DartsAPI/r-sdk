@@ -1,0 +1,14 @@
+Package: dartsapi
+Title: Darts Results, Averages, Rankings and Ratings as Data Frames
+Version: 1.0.0
+Author: Darts API [aut]
+Maintainer: Darts API <DartsAPI@users.noreply.github.com>
+Description: Darts results back to 1994 with three-dart averages, 180s and checkouts, player statistics, head to head, ratings and the Order of Merit from the Darts API, as data frames.
+License: MIT + file LICENSE
+URL: https://dartsapi.com, https://github.com/DartsAPI/r-sdk
+BugReports: https://github.com/DartsAPI/r-sdk/issues
+Depends: R (>= 4.0)
+Imports: curl, jsonlite
+Suggests: testthat (>= 3.0.0)
+Config/testthat/edition: 3
+Encoding: UTF-8
